@@ -1,0 +1,86 @@
+[0m13:52:35.503409 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020A0F9FCD40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020A0D9BDFA0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020A0D3DA5A0>]}
+
+
+============================== 13:52:35.632399 | 834ee20d-113a-4f6a-ace4-91f0eff8568c ==============================
+[0m13:52:35.632399 [info ] [MainThread]: Running with dbt=1.11.7
+[0m13:52:35.633408 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\darpa\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt init', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m13:52:36.160407 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\darpa\.dbt
+[0m13:53:16.279962 [debug] [MainThread]: Starter project path: C:\Users\darpa\Downloads\dbt\.venv\Lib\site-packages\dbt\include\starter_project
+[0m13:53:16.324801 [info ] [MainThread]: 
+Your new dbt project "darpan_dbt_tutorial" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m13:53:16.325768 [info ] [MainThread]: Setting up your profile.
+[0m13:53:57.321054 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m13:53:57.321054 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m13:53:57.321054 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m13:57:16.492399 [info ] [MainThread]: Profile darpan_dbt_tutorial written to C:\Users\darpa\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m13:57:16.493907 [debug] [MainThread]: Command `dbt init` succeeded at 13:57:16.493907 after 281.13 seconds
+[0m13:57:16.494916 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020A11023950>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020A35A509B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020A35A30500>]}
+[0m13:57:16.495923 [debug] [MainThread]: Flushing usage events
+[0m13:57:17.106203 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:57:25.860764 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000144C50E6FF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000144C5BF0350>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000144C5BF03B0>]}
+
+
+============================== 13:57:25.878334 | 6db228d9-0487-457a-afec-a2ca0951a7d2 ==============================
+[0m13:57:25.878334 [info ] [MainThread]: Running with dbt=1.11.7
+[0m13:57:25.879319 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\darpa\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt debug', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m13:57:26.054732 [info ] [MainThread]: dbt version: 1.11.7
+[0m13:57:26.055731 [info ] [MainThread]: python version: 3.12.10
+[0m13:57:26.055731 [info ] [MainThread]: python path: C:\Users\darpa\Downloads\dbt\.venv\Scripts\python.exe
+[0m13:57:26.056736 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m13:57:29.902654 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m13:57:29.902654 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m13:57:29.902654 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m13:57:39.062338 [info ] [MainThread]: Using profiles dir at C:\Users\darpa\.dbt
+[0m13:57:39.063346 [info ] [MainThread]: Using profiles.yml file at C:\Users\darpa\.dbt\profiles.yml
+[0m13:57:39.064850 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\darpa\Downloads\dbt\dbt_project.yml
+[0m13:57:39.065856 [info ] [MainThread]: adapter type: databricks
+[0m13:57:39.065856 [info ] [MainThread]: adapter version: 1.10.9
+[0m13:57:39.066856 [info ] [MainThread]: Configuration:
+[0m13:57:39.067859 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m13:57:39.067859 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m13:57:39.067859 [info ] [MainThread]: Required dependencies:
+[0m13:57:39.068856 [debug] [MainThread]: Executing "git --help"
+[0m13:57:39.120574 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m13:57:39.120574 [debug] [MainThread]: STDERR: "b''"
+[0m13:57:39.121576 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m13:57:39.121576 [info ] [MainThread]: Connection:
+[0m13:57:39.122576 [info ] [MainThread]:   host: dbc-466560f2-a1aa.cloud.databricks.com
+[0m13:57:39.123191 [info ] [MainThread]:   http_path: /sql/1.0/warehouses/cce0e35ccfc9c9cf
+[0m13:57:39.123191 [info ] [MainThread]:   catalog: dbt_tutorial
+[0m13:57:39.123191 [info ] [MainThread]:   schema: default
+[0m13:57:39.124708 [info ] [MainThread]: Registered adapter: databricks=1.10.9
+[0m13:57:39.395951 [debug] [MainThread]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=debug) - Creating connection
+[0m13:57:39.395951 [debug] [MainThread]: Acquiring new databricks connection 'debug'
+[0m13:57:39.395951 [debug] [MainThread]: Using databricks connection "debug"
+[0m13:57:39.395951 [debug] [MainThread]: On debug: select 1 as id
+[0m13:57:39.396970 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m13:57:40.141099 [debug] [MainThread]: Databricks adapter: Connection(session-id=01f11a70-a8ee-1b6a-b349-ce64e067cad1) - Created
+[0m13:57:40.607501 [debug] [MainThread]: SQL status: OK in 1.210 seconds
+[0m13:57:40.608503 [debug] [MainThread]: Databricks adapter: Cursor(session-id=01f11a70-a8ee-1b6a-b349-ce64e067cad1, command-id=01f11a70-a926-12df-b0e1-8939b6c2510b) - Closing
+[0m13:57:40.609523 [debug] [MainThread]: On debug: Close
+[0m13:57:40.610514 [debug] [MainThread]: Databricks adapter: Connection(session-id=01f11a70-a8ee-1b6a-b349-ce64e067cad1) - Closing
+[0m13:57:40.716474 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m13:57:40.717720 [info ] [MainThread]: [31m1 check failed:[0m
+[0m13:57:40.717720 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\darpa\Downloads\dbt\dbt_project.yml> not found
+
+[0m13:57:40.718721 [debug] [MainThread]: Command `dbt debug` failed at 13:57:40.718721 after 15.02 seconds
+[0m13:57:40.718721 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000144C5E53590>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000144C5E2D430>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000144EAC37410>]}
+[0m13:57:40.719722 [debug] [MainThread]: Flushing usage events
+[0m13:57:41.191069 [debug] [MainThread]: An error was encountered while trying to flush usage events
